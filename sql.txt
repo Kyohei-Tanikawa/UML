@@ -1,0 +1,383 @@
+create table car_type(
+ type_no number(2),
+ type varchar2(50)
+);
+
+create table fuel_type(
+ fuel_no number(2),
+ fuel varchar2(50)
+);
+
+CREATE TABLE car (
+    car_no NUMBER(3),
+    manufacturer VARCHAR2(30),
+    car_name VARCHAR2(50),
+    price NUMBER(6),
+    type_no NUMBER(2),
+    fuel_no NUMBER(2));
+
+
+INSERT INTO car_type VALUES (1, '軽自動車');
+INSERT INTO car_type VALUES (2, 'コンパクト');
+INSERT INTO car_type VALUES (3, 'セダン・ハッチバック');
+INSERT INTO car_type VALUES (4, 'ステーションワゴン');
+INSERT INTO car_type VALUES (5, 'ミニバン');
+INSERT INTO car_type VALUES (6, 'SUV');
+INSERT INTO car_type VALUES (7, 'スポーツ');
+INSERT INTO car_type VALUES (8, 'EV（電気自動車）');
+
+
+-- fuel_type のデータ（新規作成）
+INSERT INTO fuel_type VALUES (1, 'レギュラー');
+INSERT INTO fuel_type VALUES (2, 'ハイオク');
+INSERT INTO fuel_type VALUES (3, '軽油');
+INSERT INTO fuel_type VALUES (4, '電気');
+
+INSERT INTO car VALUES (1, 'スズキ', 'ワゴンR', 6000, 1, 1);
+INSERT INTO car VALUES (2, 'ダイハツ', 'ムーブ', 6500, 1, 1);
+INSERT INTO car VALUES (3, 'ホンダ', 'フィット', 7000, 2, 1);
+INSERT INTO car VALUES (4, 'ニッサン', 'リーフ', 12000, 8, 5);
+INSERT INTO car VALUES (5, 'トヨタ', 'プリウス', 10000, 3, 4);
+INSERT INTO car VALUES (6, 'ミツビシ', 'eKクロス', 5500, 1, 1);
+INSERT INTO car VALUES (7, 'トヨタ', 'ヤリス', 7500, 2, 4);
+INSERT INTO car VALUES (8, 'ホンダ', 'N-WGN', 5700, 1, 1);
+INSERT INTO car VALUES (9, 'トヨタ', 'ランドクルーザー', 21000, 6, 3);
+INSERT INTO car VALUES (10, 'マツダ', 'ロードスター', 11000, 7, 2);
+INSERT INTO car VALUES (11, 'スバル', 'レヴォーグ', 15500, 4, 1);
+INSERT INTO car VALUES (12, 'トヨタ', 'カローラ', 8000, 3, 4);
+INSERT INTO car VALUES (13, 'トヨタ', 'シエンタ', 8000, 5, 1);
+INSERT INTO car VALUES (14, 'ホンダ', 'シビック', 13000, 3, 4);
+INSERT INTO car VALUES (15, 'ミツビシ', 'デリカD5', 15000, 5, 3);
+INSERT INTO car VALUES (16, 'スバル', 'インプレッサ', 9500, 3, 1);
+INSERT INTO car VALUES (17, 'マツダ', 'ロードスター', 12500, 7, 2);
+INSERT INTO car VALUES (18, 'ホンダ', 'シビック', 12500, 3, 2);
+INSERT INTO car VALUES (19, 'スバル', 'レヴォーグ', 15000, 4, 1);
+INSERT INTO car VALUES (20, 'トヨタ', 'アクア', 7500, 2, 4);
+INSERT INTO car VALUES (21, 'ダイハツ', 'コペン', 8500, 7, 1);
+INSERT INTO car VALUES (22, 'ホンダ', 'フリード', 9000, 5, 1);
+INSERT INTO car VALUES (23, 'スバル', 'フォレスター', 13000, 6, 4);
+INSERT INTO car VALUES (24, 'トヨタ', 'ヤリス', 7500, 2, 4);
+INSERT INTO car VALUES (25, 'トヨタ', 'ランドクルーザー', 21000, 6, 3);
+INSERT INTO car VALUES (26, 'ニッサン', 'セレナ', 13000, 5, 1);
+INSERT INTO car VALUES (27, 'マツダ', 'MAZDA3', 11000, 3, 3);
+INSERT INTO car VALUES (28, 'スズキ', 'ハスラー', 6800, 1, 4);
+INSERT INTO car VALUES (29, 'マツダ', 'CX-5', 12500, 6, 1);
+INSERT INTO car VALUES (30, 'トヨタ', 'ハリアー', 14000, 6, 4);
+INSERT INTO car VALUES (31, 'トヨタ', 'カローラ', 8000, 3, 4);
+INSERT INTO car VALUES (32, 'トヨタ', 'ハリアー', 13000, 6, 1);
+INSERT INTO car VALUES (33, 'ニッサン', 'ノート', 9000, 2, 4);
+INSERT INTO car VALUES (34, 'スズキ', 'ハスラー', 5300, 1, 1);
+INSERT INTO car VALUES (35, 'トヨタ', 'アルファード', 19000, 5, 4);
+INSERT INTO car VALUES (36, 'スズキ', 'ハスラー', 6300, 1, 1);
+INSERT INTO car VALUES (37, 'トヨタ', 'ランドクルーザー', 23000, 6, 2);
+INSERT INTO car VALUES (38, 'ニッサン', 'エクストレイル', 13500, 6, 4);
+INSERT INTO car VALUES (39, 'トヨタ', 'ルーミー', 7500, 2, 1);
+INSERT INTO car VALUES (40, 'トヨタ', 'シエンタ', 9500, 5, 4);
+INSERT INTO car VALUES (41, 'トヨタ', 'ヤリス', 7000, 2, 1);
+INSERT INTO car VALUES (42, 'スズキ', 'ソリオ', 7500, 2, 4);
+INSERT INTO car VALUES (43, 'ダイハツ', 'タント', 6700, 1, 1);
+INSERT INTO car VALUES (44, 'トヨタ', 'シエンタ', 9500, 5, 4);
+INSERT INTO car VALUES (45, 'ダイハツ', 'タフト', 7400, 1, 1);
+INSERT INTO car VALUES (46, 'トヨタ', 'ヤリス', 8500, 2, 4);
+INSERT INTO car VALUES (47, 'ダイハツ', 'タント', 7700, 1, 1);
+INSERT INTO car VALUES (48, 'ニッサン', 'ノート', 8500, 2, 4);
+INSERT INTO car VALUES (49, 'トヨタ', 'スープラ', 24500, 7, 2);
+INSERT INTO car VALUES (50, 'トヨタ', 'アクア', 8000, 2, 4);
+INSERT INTO car VALUES (51, 'スバル', 'フォレスター', 13500, 6, 4);
+INSERT INTO car VALUES (52, 'ニッサン', 'ノート', 8500, 2, 4);
+INSERT INTO car VALUES (53, 'スズキ', 'ジムニー', 6000, 6, 1);
+INSERT INTO car VALUES (54, 'ニッサン', 'セレナ', 14000, 5, 4);
+INSERT INTO car VALUES (55, 'トヨタ', 'ルーミー', 7500, 2, 1);
+INSERT INTO car VALUES (56, 'ダイハツ', 'ミラトコット', 5300, 1, 1);
+INSERT INTO car VALUES (57, 'トヨタ', 'スープラ', 24000, 7, 2);
+INSERT INTO car VALUES (58, 'トヨタ', 'RAV4', 12500, 6, 1);
+INSERT INTO car VALUES (59, 'ホンダ', 'N-BOX', 7800, 1, 1);
+INSERT INTO car VALUES (60, 'マツダ', 'MAZDA3', 9500, 3, 1);
+INSERT INTO car VALUES (61, 'ニッサン', 'サクラ', 10000, 8, 5);
+INSERT INTO car VALUES (62, 'スズキ', 'スイフト', 8300, 2, 4);
+INSERT INTO car VALUES (63, 'マツダ', 'ロードスター', 11000, 7, 2);
+INSERT INTO car VALUES (64, 'ホンダ', 'フリード', 9500, 5, 4);
+INSERT INTO car VALUES (65, 'トヨタ', 'スープラ', 26000, 7, 2);
+INSERT INTO car VALUES (66, 'ダイハツ', 'タント', 7200, 1, 1);
+INSERT INTO car VALUES (67, 'ホンダ', 'ステップワゴン', 14000, 5, 4);
+INSERT INTO car VALUES (68, 'マツダ', 'CX-5', 14000, 6, 3);
+INSERT INTO car VALUES (69, 'トヨタ', 'RAV4', 12500, 6, 1);
+INSERT INTO car VALUES (70, 'マツダ', 'CX-5', 12500, 6, 1);
+INSERT INTO car VALUES (71, 'ニッサン', 'ノート', 8500, 2, 4);
+INSERT INTO car VALUES (72, 'ニッサン', 'セレナ', 13000, 5, 1);
+INSERT INTO car VALUES (73, 'ミツビシ', 'アウトランダー', 17000, 6, 4);
+INSERT INTO car VALUES (74, 'スズキ', 'ソリオ', 7500, 2, 4);
+INSERT INTO car VALUES (75, 'スズキ', 'スペーシア', 7100, 1, 4);
+INSERT INTO car VALUES (76, 'マツダ', 'CX-30', 10500, 6, 1);
+INSERT INTO car VALUES (77, 'トヨタ', 'ルーミー', 7000, 2, 1);
+INSERT INTO car VALUES (78, 'ミツビシ', 'eKクロス', 6000, 1, 1);
+INSERT INTO car VALUES (79, 'ミツビシ', 'eKクロス', 6500, 1, 4);
+INSERT INTO car VALUES (80, 'スズキ', 'ソリオ', 7000, 2, 1);
+INSERT INTO car VALUES (81, 'ホンダ', 'N-WGN', 7200, 1, 1);
+INSERT INTO car VALUES (82, 'マツダ', 'CX-30', 12500, 6, 3);
+INSERT INTO car VALUES (83, 'ニッサン', 'サクラ', 10000, 8, 5);
+INSERT INTO car VALUES (84, 'トヨタ', 'アルファード', 19000, 5, 4);
+INSERT INTO car VALUES (85, 'ホンダ', 'ヴェゼル', 11500, 6, 4);
+INSERT INTO car VALUES (86, 'ミツビシ', 'デリカD5', 16000, 5, 3);
+INSERT INTO car VALUES (87, 'マツダ', 'MAZDA3', 9500, 3, 1);
+INSERT INTO car VALUES (88, 'トヨタ', 'ルーミー', 7000, 2, 1);
+INSERT INTO car VALUES (89, 'ニッサン', 'デイズ', 5500, 1, 1);
+INSERT INTO car VALUES (90, 'トヨタ', 'ハリアー', 13500, 6, 4);
+INSERT INTO car VALUES (91, 'スバル', 'フォレスター', 12000, 6, 1);
+INSERT INTO car VALUES (92, 'トヨタ', 'シエンタ', 9000, 5, 4);
+INSERT INTO car VALUES (93, 'トヨタ', 'アルファード', 19000, 5, 4);
+INSERT INTO car VALUES (94, 'トヨタ', 'ランドクルーザー', 21500, 6, 3);
+INSERT INTO car VALUES (95, 'ダイハツ', 'コペン', 9000, 7, 1);
+INSERT INTO car VALUES (96, 'ホンダ', 'N-BOX', 6800, 1, 1);
+INSERT INTO car VALUES (97, 'マツダ', 'CX-30', 12500, 6, 3);
+INSERT INTO car VALUES (98, 'ダイハツ', 'タント', 6200, 1, 1);
+INSERT INTO car VALUES (99, 'マツダ', 'ロードスター', 11500, 7, 2);
+INSERT INTO car VALUES (100, 'ニッサン', 'デイズ', 6500, 1, 1);
+
+select type from car_type;
+select car_name,price from car;
+select * from car;
+
+select * from car where manufacturer = 'ミツビシ';
+select * from car where price between 5000 and 10000;
+
+update car set price = 13000 where car_no=5;
+
+delete from car where car_no = 5;
+
+
+select * from car where car_name like '%ア%';
+
+select * from car order by price DESC
+
+select * from car where rownum <= 10;
+
+select * from car order by price desc fetch first 10 rows only;
+select * from car order by price desc offset 10 rows fetch next 10 rows only;
+
+
+select * from car where car_name = 'アウトランダー' or car_name = 'デリカD5';
+select * from car where car_name in ('アウトランダー','デリカD5','eKクロス');
+
+SELECT * FROM car WHERE manufacturer NOT IN ('トヨタ','ニッサン');
+
+
+select distinct price from car order by price;
+
+
+select * from car inner join car_type on car.type_no = car_type .type_no;
+
+
+insert into car (car_no,manufacturer,car_name,type_no) values(101,'ミツビシ','ランエボ',6);
+
+
+create table car(
+ car_no number(3) primary key not null,
+ manufacturer varchar2(30) not null,
+ car_name varchar2(20) not null,
+ price number(6) default 0 not null check (price>=0),
+ type_no number(2) not null
+);
+
+select car_name, price, price*0.7 from car;
+select price, round(price*0.66666,-1) as discount from car;
+
+select car_name, price, type, from car inner join car_type on car.type_no = car_type .type_no;
+
+select car_name, length(car_name) from car order by length(car_name) desc ;
+
+select car_no,car_name,replace(car_name,'ス','す') from car order by car_no;
+
+
+create table human (
+human_num number(3) primary key not null,
+name varchar2(20) not null,
+birthday date
+);
+
+
+insert into human values (1,'谷川恭平', '2000-5-11');
+insert into human values (2, '伊藤正剛', '2001-2-17');
+insert into human values (3, '吉田峻', '1999-4-10');
+insert into human values (4, '金子優衣', '2003-7-9');
+
+select name, birthday,birthday+20,add_months(birthday,1) from human;
+
+
+select type_no,avg(price) from car group by type_no;
+
+
+
+select car.type_no,type,round(avg(price),0) from car inner join car_type on car.type_no = car_type.type_no group by car.type_no,type order by car.type_no;
+
+
+select round(avg(price),0),car.type_no,type from car inner join car_type on car.type_no = car_type.type_no group by car.type_no,type having round(avg(price),0) >= 10000 order by car.type_no ;
+
+select car.* ,price*1.1 from car;
+
+
+
+select * from car where price >= (select avg(price) from car);
+
+
+
+
+create table bank_accountdrop table bank (
+account_id number(10) primary key,
+account_name varchar2(20) not null,
+balance number(10)
+);
+
+insert into bank_account values(1001,'谷川恭平',100000);
+insert into bank_account values(1002,'伊藤正剛',100000);
+insert into bank_account values(1003,'吉田峻',100000);
+
+select * from bank_account;
+
+commit;
+
+set autocommit off
+
+
+update bank_account set balance = balance - 10000 where account_id = 1001;
+update bank_account set balance = balance - 10000 where account_id = 1002;
+
+rollback;
+
+set autocommit on
+
+
+
+create table vegetable (
+v_id varchar2(4) primary key not null,
+name varchar2(30) not null,
+price number(5) not null check (price>=0)
+);
+
+INSERT INTO vegetable VALUES ('v001', 'トマト', 150);
+INSERT INTO vegetable VALUES ('v002', 'キャベツ', 180);
+INSERT INTO vegetable VALUES ('v003', 'レタス', 200);
+INSERT INTO vegetable VALUES ('v004', 'キュウリ', 60);
+INSERT INTO vegetable VALUES ('v005', 'ナス', 80);
+INSERT INTO vegetable VALUES ('v006', 'ニンジン', 70);
+INSERT INTO vegetable VALUES ('v007', 'タマネギ', 80);
+INSERT INTO vegetable VALUES ('v008', 'ジャガイモ', 60);
+INSERT INTO vegetable VALUES ('v009', '大根', 150);
+INSERT INTO vegetable VALUES ('v010', '白菜', 250);
+INSERT INTO vegetable VALUES ('v011', 'ほうれん草', 160);
+INSERT INTO vegetable VALUES ('v012', '小松菜', 130);
+INSERT INTO vegetable VALUES ('v013', 'ブロッコリー', 198);
+INSERT INTO vegetable VALUES ('v014', 'カリフラワー', 248);
+INSERT INTO vegetable VALUES ('v015', 'ピーマン', 40);
+INSERT INTO vegetable VALUES ('v016', 'パプリカ', 150);
+INSERT INTO vegetable VALUES ('v017', 'オクラ', 120);
+INSERT INTO vegetable VALUES ('v018', 'ゴーヤ', 180);
+INSERT INTO vegetable VALUES ('v019', 'サツマイモ', 150);
+INSERT INTO vegetable VALUES ('v020', 'サトイモ', 300);
+INSERT INTO vegetable VALUES ('v021', '長芋', 280);
+INSERT INTO vegetable VALUES ('v022', 'レンコン', 250);
+INSERT INTO vegetable VALUES ('v023', 'ゴボウ', 160);
+INSERT INTO vegetable VALUES ('v024', 'カボチャ', 400);
+INSERT INTO vegetable VALUES ('v025', 'ズッキーニ', 130);
+INSERT INTO vegetable VALUES ('v026', 'トウモロコシ', 150);
+INSERT INTO vegetable VALUES ('v027', '枝豆', 200);
+INSERT INTO vegetable VALUES ('v028', 'インゲン', 150);
+INSERT INTO vegetable VALUES ('v029', 'スナップエンドウ', 180);
+INSERT INTO vegetable VALUES ('v030', '絹さや', 160);
+INSERT INTO vegetable VALUES ('v031', 'ソラマメ', 250);
+INSERT INTO vegetable VALUES ('v032', 'グリーンピース', 200);
+INSERT INTO vegetable VALUES ('v033', 'もやし', 38);
+INSERT INTO vegetable VALUES ('v034', '豆苗', 98);
+INSERT INTO vegetable VALUES ('v035', 'カイワレ大根', 50);
+INSERT INTO vegetable VALUES ('v036', 'ブロッコリースプラウト', 128);
+INSERT INTO vegetable VALUES ('v037', 'ネギ', 180);
+INSERT INTO vegetable VALUES ('v038', '白ネギ', 200);
+INSERT INTO vegetable VALUES ('v039', '青ネギ', 120);
+INSERT INTO vegetable VALUES ('v040', 'わけぎ', 150);
+INSERT INTO vegetable VALUES ('v041', 'ニラ', 100);
+INSERT INTO vegetable VALUES ('v042', 'ニンニク', 150);
+INSERT INTO vegetable VALUES ('v043', '生姜', 120);
+INSERT INTO vegetable VALUES ('v044', 'ミョウガ', 160);
+INSERT INTO vegetable VALUES ('v045', '大葉', 100);
+INSERT INTO vegetable VALUES ('v046', 'パクチー', 180);
+INSERT INTO vegetable VALUES ('v047', 'パセリ', 120);
+INSERT INTO vegetable VALUES ('v048', 'バジル', 150);
+INSERT INTO vegetable VALUES ('v049', 'セロリ', 150);
+INSERT INTO vegetable VALUES ('v050', '春菊', 160);
+INSERT INTO vegetable VALUES ('v051', '水菜', 120);
+INSERT INTO vegetable VALUES ('v052', 'チンゲン菜', 130);
+INSERT INTO vegetable VALUES ('v053', '高菜', 150);
+INSERT INTO vegetable VALUES ('v054', '空心菜', 180);
+INSERT INTO vegetable VALUES ('v055', 'モロヘイヤ', 150);
+INSERT INTO vegetable VALUES ('v056', 'つるむらさき', 140);
+INSERT INTO vegetable VALUES ('v057', '明日葉', 200);
+INSERT INTO vegetable VALUES ('v058', 'ルッコラ', 150);
+INSERT INTO vegetable VALUES ('v059', 'クレソン', 180);
+INSERT INTO vegetable VALUES ('v060', 'サラダ菜', 120);
+INSERT INTO vegetable VALUES ('v061', 'サンチュ', 150);
+INSERT INTO vegetable VALUES ('v062', 'サニーレタス', 180);
+INSERT INTO vegetable VALUES ('v063', 'グリーンリーフ', 180);
+INSERT INTO vegetable VALUES ('v064', 'チコリー', 250);
+INSERT INTO vegetable VALUES ('v065', 'アーティチョーク', 450);
+INSERT INTO vegetable VALUES ('v066', 'アスパラガス', 198);
+INSERT INTO vegetable VALUES ('v067', 'ホワイトアスパラ', 298);
+INSERT INTO vegetable VALUES ('v068', 'タケノコ', 350);
+INSERT INTO vegetable VALUES ('v069', '椎茸', 200);
+INSERT INTO vegetable VALUES ('v070', 'しめじ', 98);
+INSERT INTO vegetable VALUES ('v071', 'えのき', 88);
+INSERT INTO vegetable VALUES ('v072', 'エリンギ', 98);
+INSERT INTO vegetable VALUES ('v073', '舞茸', 128);
+INSERT INTO vegetable VALUES ('v074', 'なめこ', 88);
+INSERT INTO vegetable VALUES ('v075', 'マッシュルーム', 198);
+INSERT INTO vegetable VALUES ('v076', 'エシャロット', 200);
+INSERT INTO vegetable VALUES ('v077', 'ラディッシュ', 150);
+INSERT INTO vegetable VALUES ('v078', 'カブ', 160);
+INSERT INTO vegetable VALUES ('v079', 'コールラビ', 250);
+INSERT INTO vegetable VALUES ('v080', 'ビーツ', 300);
+INSERT INTO vegetable VALUES ('v081', 'ロマネスコ', 298);
+INSERT INTO vegetable VALUES ('v082', '芽キャベツ', 200);
+INSERT INTO vegetable VALUES ('v083', 'ケール', 180);
+INSERT INTO vegetable VALUES ('v084', 'スイスチャード', 180);
+INSERT INTO vegetable VALUES ('v085', '冬瓜', 300);
+INSERT INTO vegetable VALUES ('v086', '糸ウリ', 250);
+INSERT INTO vegetable VALUES ('v087', 'はやとうり', 150);
+INSERT INTO vegetable VALUES ('v088', '夕顔', 400);
+INSERT INTO vegetable VALUES ('v089', '菊芋', 250);
+INSERT INTO vegetable VALUES ('v090', 'チョロギ', 300);
+INSERT INTO vegetable VALUES ('v091', '百合根', 400);
+INSERT INTO vegetable VALUES ('v092', 'くわい', 350);
+INSERT INTO vegetable VALUES ('v093', 'ふき', 180);
+INSERT INTO vegetable VALUES ('v094', 'つくし', 200);
+INSERT INTO vegetable VALUES ('v095', 'タラの芽', 300);
+INSERT INTO vegetable VALUES ('v096', 'ふきのとう', 250);
+INSERT INTO vegetable VALUES ('v097', 'こごみ', 200);
+INSERT INTO vegetable VALUES ('v098', 'わらび', 180);
+INSERT INTO vegetable VALUES ('v099', 'ぜんまい', 200);
+INSERT INTO vegetable VALUES ('v100', 'うど', 250);
+
+
+jdbc:oracle:thin:@//localhost:1521/FREEPDB1
+
+
+try(
+			Connection con = DriverManager.getConnection(url,user_id,password);
+			PreparedStatement ps = con.prepareStatement(sql);
+				) {
+					ResultSet rs = ps.executeQuery();
+					
+					if(rs.next()) {
+						String v_id = rs.getString("v_id");
+						String name = rs.getString("name");
+						int price = rs.getInt("price");
+						v = new Vegetable(v_id, name,price);
+					}
+			
+			
+		} catch(Exception e) {
+			System.out.println("接続エラーが発生しました。");
+		}
+		
+		return v;
+
+
+
